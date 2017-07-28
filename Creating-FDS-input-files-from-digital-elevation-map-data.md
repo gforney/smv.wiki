@@ -6,10 +6,6 @@ Notes on creating FDS input files from digital elevation map (dem) files (prelim
 The steps in this section need only be performed once.
 
 * Install the latest smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
-   + test1
-      + testa
-      + testa
-   + test2
 
 * Install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain images files from jpeg 2000 to jpeg format
 
@@ -17,11 +13,9 @@ The steps in this section need only be performed once.
 to obtain elevation data and terrain images.
 A map of the United States is on the right and a set of data download options is on the left.
 
-* Obtain Elevation data from the USGS website
+   * Obtain Elevation data from the USGS website
 
 1. Select the _Elevation Products (3DEP)_ checkbox.
-   1. test1
-   2. test2
 2. Select 1/3 arc-second DEM checkbox
 3. Select the _GridFloat_ File format option
 4. Click on the map and zoom in to a region of interest.
@@ -33,7 +27,7 @@ USGS NED 1/3 arc-second ...... 1 x 1 degree .
 8. Unzip these files using a program such as Winzip. Open the directory created with the unzip operation and
 copy the .flt and .hdr files to a directory where you'll keep your elevation and image files.
 
-* Obtain Terrain Images from the USGS website
+   * Obtain Terrain Images from the USGS website
 
 1. Click on the _Return to Search_ button
 and uncheck (if checked) the _Elevation Products (3DEP)_ checkbox
