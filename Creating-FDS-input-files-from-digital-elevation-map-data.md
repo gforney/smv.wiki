@@ -180,7 +180,9 @@ cases when there is no overlap between two adjacent images.
 
 ### Examples
 
-tower.in:
+#### Devils Tower
+
+dem2fds input file:
 ```
 GRID
  100 100 30
@@ -190,8 +192,15 @@ LONGLATMINMAX
 
 create fds input file using:
 
-dem2fds -overlap -dir terrain\tower tower.in
+`dem2fds -overlap -dir terrain\tower tower.in`
 
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
+
+create following image using
+
+```
+fds tower.fds
+smokeview tower.fds
+```
 
 ![devils tower](https://github.com/gforney/smv/wiki/images/tower1.png)
