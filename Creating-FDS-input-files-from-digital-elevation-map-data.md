@@ -20,6 +20,8 @@ A map of the United States is on the right and a set of data download options is
 * Obtain Elevation data from the USGS website
 
 1. Select the _Elevation Products (3DEP)_ checkbox.
+   1. test1
+   2. test2
 2. Select 1/3 arc-second DEM checkbox
 3. Select the _GridFloat_ File format option
 4. Click on the map and zoom in to a region of interest.
