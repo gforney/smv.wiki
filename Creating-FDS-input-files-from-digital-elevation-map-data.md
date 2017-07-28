@@ -1,0 +1,187 @@
+
+Notes on creating FDS input files from digital elevation map (dem) files (preliminary)
+
+### Preliminaries
+
+The steps in this section need only be performed once.
+
+* Install the latest smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
+
+* Install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain images files from jpeg 2000 to jpeg format
+
+* Go to the USGS National Map website at <https://viewer.nationalmap.gov/basic/>
+to obtain elevation data and terrain images.
+A map of the United States is on the right and a set of data download options is on the left.
+
+* Obtain Elevation data from the USGS website
+
+1. Select the _Elevation Products (3DEP)_ checkbox.
+2. Select 1/3 arc-second DEM checkbox
+3. Select the _GridFloat_ File format option
+4. Click on the map and zoom in to a region of interest.
+5. Click on the _Find Products_ button.  You should see one or more
+entries listed with headings beginning with
+USGS NED 1/3 arc-second ...... 1 x 1 degree .
+6. Click on the _Footprint_ link to verify where various files are located.
+7. Click on _Download_ link to download files of interest.
+8. Unzip these files using a program such as Winzip. Open the directory created with the unzip operation and
+copy the .flt and .hdr files to a directory where you'll keep your elevation and image files.
+
+* Obtain Terrain Images from the USGS website
+
+1. Click on the _Return to Search_ button
+and uncheck (if checked) the _Elevation Products (3DEP)_ checkbox
+2. Select the _Imagery - 1 meter (NAIP)_ checkbox
+3. Click on the map and zoom in to
+a region of interest within the elevation region selected for for elevation files.
+4. Click on the _Find Products_ button.  You should see one or more
+entries with each entry beginning with **m_** and ending with **.jp2** .
+5. Click on the _Footprint- link to verify image file locations.
+6. Click on _Download_ link to download files of interest. The image files should
+cover the region you are using to define an FDS input file.
+7. Copy the downloaded files to the same directory you used to copy the .flt and .hdr elevation files.
+8. The .jp2 files you just downloaded are in _jpeg 2000_ format.
+They need to be converted to jpeg format .
+To do this on a PC, run the `jp2conv` command.
+On Linux or a Mac, run the `jp2conv.sh` command.
+These commands are installed with the latest version of Smokeview.
+
+### Creating an FDS input file from dem data
+
+* Create a file named `casename.in` containing the following lines
+
+```
+GRID
+ ibar jbar kbar
+ LONGLATMINMAX
+ longmin longmax latmin latmax
+```
+
+where `ibar` and `jbar` are the number of longitude and latitude divisions
+and `kbar` is the number of divisions along the z direction and
+`longmin`, `longmax`, `latmin` and `latmax`
+are the minimum and maximum
+longitude and latitude of the region  being modeled.
+
+Two other methods for specifying a terrain region are to use the
+`LONGLATCENTER` or `LONGLATORIG` keywords as in
+
+```
+GRID
+  ibar jbar kbar dx dy
+  LONGLATCENTER
+  longcen  latcen
+```
+
+or
+
+```
+GRID
+  ibar jbar kbar dx dy
+  LONGLATORIG
+  longorig  latorig
+```
+
+where `dx` and `dy` are the scenario width and length in meters
+( `ibar`, `jbar` and `ibar` are defined as before),
+`longcen` and `latcen` are the longitude and
+latitude at the scenario center,
+`i.e.` at position (`dx/2`, `dy/2`)
+and `longorig` and `latorig` are the longitude and
+latitude at the scenario origin,
+`i.e.` at position (`0.0, 0.0`).
+
+* To create an FDS input file, run the command:
+
+```
+ dem2fds -d elevation_directory casename.in
+```
+where `elevation_directory` is the path of the directory containing the
+elevation and image files downloaded previously and
+casename.in is the file containing `GRID` and `LATLONG...` keywords.
+
+* To view the case, run the commands:
+
+```
+fds casename.fds
+smokeview casename
+```
+
+Note, the FDS input file, `casename.fds` is only a starting point.  You will need to
+edit it to model your scenario as you wish.
+
+### dem2fds Input Keywords
+
+* GRID - Specifying the simulation grid
+
+```
+GRID
+ ibar jbar kbar dx dy zmin zmax
+```
+
+ibar, jbar, bar - number of divisions along the x, y and z directions
+dx, dy - distance along the x and y axis.
+
+Note, dx and dy are required if LATLONGCENTER or
+LATLONGORIG are used to specify a terrain region and
+optional if LATLONGMINMAX is used to specify a terrain region (dem2fds computes
+dx and dy for LATLONGMINMAX keywords).
+
+zmin, zmax - minimum and maximum z elevation.  These parameters are optional.
+
+
+* LONGLATCENTER - specifying the longitude and latitude at the scenario center
+
+```
+LONGLATCENTER
+ longcen latcen
+```
+
+longcen, latcen - longitude and latitude at the center of the scenario, at
+position (dx/2,dy/2) .
+
+* LONGLATORIG - specifying the longitude and latitude at the scenario origin
+
+```
+LONGLATORIG
+ longorig latorig
+```
+
+longorig, latorig - longitude and latitude at the origin of the scenario, at
+position (0,0) .
+
+* LONGLATMINMAX - specifying longitudes and latitudes that bound the scenario
+
+```
+LONGLATMINMAX
+ longmin longmax latmin latmax
+```
+
+longmin, longmax - minimum and maximum longitude
+latmin, latmax - minimum and maximum latitude
+
+### dem2fds Command Line Options
+
+```
+dem2fds (SMV6.5.3-3-g4322120) Jul  5 2017
+Create an FDS input file using elevation and image
+  data obtained from http://viewer.nationalmap.gov 
+
+Usage:
+  dem2fds [options] casename.in
+  -dir dir  - directory containing map and elevation files
+  -elevdir dir - directory containing elevation files (if different than -dir directory)
+  -geom     - represent terrain using using &GEOM keywords (experimental)
+  -obst     - represent terrain using &OBST keywords 
+  -help      - display help summary
+  -help_all  - display all help info
+  -version   - display version information
+```
+
+* The `-obst` option is used by default.
+* The `-geom` option is experimental testing the new geometry file format.
+* All terrain images should contain a 300 pixel overlap buffer.  However
+this is not always the case.  The `-nobuffer` option is used for those
+cases when there is no overlap between two adjacent images.
+
+
