@@ -1,19 +1,16 @@
-
 Notes on creating FDS input files from digital elevation map (dem) files (preliminary)
 
 ### Preliminaries
 
-The steps in this section need only be performed once.
-
-* Install the latest smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
+* Install smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
 
 * Install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain images files from jpeg 2000 to jpeg format
 
-* Go to the USGS National Map website at <https://viewer.nationalmap.gov/basic/>
-to obtain elevation data and terrain images.
-A map of the United States is on the right and a set of data download options is on the left.
+* Elevation data and terrain images may be obtained from the USGS National Map website,  <https://viewer.nationalmap.gov/basic/>.
+A map of the United States is on the right and a set of data download options is on the left. Zoom in on the region
+of interest.
 
-   Obtain elevation data:
+   Obtaining elevation data:
 
    1. Select the _Elevation Products (3DEP)_ checkbox.
    2. Select 1/3 arc-second DEM checkbox
@@ -27,7 +24,7 @@ USGS NED 1/3 arc-second ...... 1 x 1 degree .
    8. Unzip these files using a program such as Winzip. Open the directory created with the unzip operation and
 copy the .flt and .hdr files to a directory where you'll keep your elevation and image files.
 
-   Obtain terrain images:
+   Obtaining terrain images:
 
    1. Click on the _Return to Search_ button
 and uncheck (if checked) the _Elevation Products (3DEP)_ checkbox
@@ -100,15 +97,12 @@ where `elevation_directory` is the path of the directory containing the
 elevation and image files downloaded previously and
 casename.in is the file containing `GRID` and `LATLONG...` keywords.
 
-* To view the case, run the commands:
+* To view the resulting case, run the commands:
 
 ```
 fds casename.fds
 smokeview casename
 ```
-
-Note, the FDS input file, `casename.fds` is only a starting point.  You will need to
-edit it to model your scenario as you wish.
 
 ### dem2fds Input Keywords
 
