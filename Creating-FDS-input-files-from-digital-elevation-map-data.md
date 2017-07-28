@@ -7,6 +7,8 @@ The steps in this section need only be performed once.
 
 * Install the latest smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
    + test1
+      + testa
+      + testa
    + test2
 
 * Install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain images files from jpeg 2000 to jpeg format
