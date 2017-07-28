@@ -182,7 +182,7 @@ cases when there is no overlap between two adjacent images.
 
 #### Devils Tower
 
-dem2fds input file:
+* input file:
 ```
 GRID
  100 100 30
@@ -190,13 +190,13 @@ LONGLATMINMAX
  -104.7256 -104.7096 44.5850 44.5945
 ```
 
-create fds input file using:
+* create fds input file using:
 
 `dem2fds -overlap -dir terrain\tower tower.in`
 
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
 
-create following image using
+* create following image using
 
 ```
 fds tower.fds
