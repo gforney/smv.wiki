@@ -178,3 +178,7 @@ Usage:
 this is not always the case.  The `-nobuffer` option is used for those
 cases when there is no overlap between two adjacent images.
 
+### Examples
+
+
+![devils tower](images/tower1.png)
