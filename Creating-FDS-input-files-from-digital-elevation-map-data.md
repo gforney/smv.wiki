@@ -181,4 +181,4 @@ cases when there is no overlap between two adjacent images.
 ### Examples
 
 
-![devils tower](images/tower1.png)
+![devils tower](https://github.com/gforney/smv/wiki/images/tower1.png)
