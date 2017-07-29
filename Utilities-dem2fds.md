@@ -2,13 +2,15 @@ Notes on creating FDS input files from digital elevation map (dem) files (prelim
 
 ### Preliminaries
 
-* Install smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
+* Download and install Smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
 
-* Install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain images files from jpeg 2000 to jpeg format
+* Download and install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain image files, downloaded from <https://viewer.nationalmap.gov/basic/>, from jpeg 2000 to jpeg format.
 
-* The elevation and terrain image data dem2fds uses to create FDS input files may be obtained from the USGS National Map website,  <https://viewer.nationalmap.gov/basic/>.
-A map of the United States is on the right and a set of data download options is on the left. Zoom in on the region
-of interest then select and download elevation and terrain image data as described below.
+* Elevation and terrain image data files dem2fds uses to create FDS input files may be obtained from
+the USGS National Map website,  <https://viewer.nationalmap.gov/basic/>.
+This website has a map of the United States on the right and a set of data
+download options is on the left. Zoom in on the region
+of interest then select and download elevation and terrain image files using the steps described below.
 
    Obtaining elevation data:
 
@@ -43,9 +45,13 @@ To do this on a PC, run the `jp2conv` command.
 On Linux or a Mac, run the `jp2conv.sh` command.
 These commands are installed with the latest version of Smokeview.
 
+
+Put the downloaded elevation and terrain files in a directory.  This directory will be referenced by
+dem2fds when creating a FDS input file.
+
 ### Creating an FDS input file from dem data
 
-* Create a file named `casename.in` containing the following lines
+* Create a dem2fds input file named `casename.in` containing the following lines
 
 ```
 GRID
@@ -54,11 +60,11 @@ GRID
  longmin longmax latmin latmax
 ```
 
-where `ibar` and `jbar` are the number of longitude and latitude divisions
-and `kbar` is the number of divisions along the z direction and
+The parameters `ibar` and `jbar` are the number of longitude and latitude divisions
+and `kbar` is the number of divisions along the z direction.  The parameters
 `longmin`, `longmax`, `latmin` and `latmax`
 are the minimum and maximum
-longitude and latitude of the region  being modeled.
+longitude and latitude enclosing the region  being modeled.
 
 Two other methods for specifying a terrain region are to use the
 `LONGLATCENTER` or `LONGLATORIG` keywords as in
@@ -88,7 +94,7 @@ and `longorig` and `latorig` are the longitude and
 latitude at the scenario origin,
 `i.e.` at position (`0.0, 0.0`).
 
-* To create an FDS input file, run the command:
+* Finally to create an FDS input file, run the command:
 
 ```
  dem2fds -d elevation_directory casename.in
@@ -104,7 +110,7 @@ fds casename.fds
 smokeview casename
 ```
 
-### dem2fds Input Keywords
+### Overview of dem2fds Input Keywords
 
 * GRID - Specifying the simulation grid
 
@@ -182,6 +188,10 @@ cases when there is no overlap between two adjacent images.
 
 1. Devils Tower
 
+Devils tower is an extinct volcano located in north eastern Wyoming.  It was chosen as a
+test case for dem2fds because it is easy to verify that the geomtry and the image is consistent
+at the tower location.
+
 * dem2fds input file:
 ```
 GRID
@@ -196,7 +206,9 @@ LONGLATMINMAX
 
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
 
-* create the following image using the commands:
+* The image below was created by running FDS on the input file generated using dem2fds then viewing with smokeview
+using:
+
 
 ```
 fds tower.fds
@@ -207,7 +219,15 @@ smokeview tower.fds
 
 2. Devils Tower
 
+This example is similar to the first.  It uses the -show command line option of dem2fds 
+to label the terrain image files and to show a red rectangle for the region being simulated.
+This is useful for ensuring that the correct files have been downloaded.
+
+
 * dem2fds input file:
+
+The longitude/latitude region is larger than in the first example.  It corresponds to the region
+of the data files that were downloaded rather than the region being modeled.
 
 ```
 GRID
@@ -217,17 +237,21 @@ LONGLATMINMAX
 
 * create an fds input file using:
 
+Again, the -show option is used to hilight the region being simulated and identify the files that were downloaded.
+
 `dem2fds -overlap -show -dir terrain\tower tower.in`
 
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
-The `-show` option labels the images files and shows a red rectangle for the region to be simulated.
 
 * create the following image using the commands:
+
+![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
 
 ```
 fds tower.fds
 smokeview tower.fds
 ```
 
-![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
+
+
 
