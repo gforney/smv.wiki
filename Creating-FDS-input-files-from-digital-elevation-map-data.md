@@ -205,8 +205,6 @@ smokeview tower.fds
 
 ![devils tower](https://github.com/gforney/smv/wiki/images/tower1.png)
 
-![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
-
 2. Devils Tower
 
 * dem2fds input file:
@@ -230,5 +228,7 @@ The `-show` option labels the images files and shows a red rectangle for the reg
 fds tower.fds
 smokeview tower.fds
 ```
+
+![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
 
 
