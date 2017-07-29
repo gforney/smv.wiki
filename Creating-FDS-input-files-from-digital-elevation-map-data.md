@@ -196,7 +196,7 @@ LONGLATMINMAX
 
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
 
-* create following image using the commands:
+* create the following image using the commands:
 
 ```
 fds tower.fds
@@ -222,7 +222,7 @@ LONGLATMINMAX
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
 The `-show` option lables the images files and shows a red rectangle for the region to be simulated.
 
-* create following image using the commands:
+* create the following image using the commands:
 
 ```
 fds tower.fds
