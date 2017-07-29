@@ -190,7 +190,7 @@ LONGLATMINMAX
  -104.7256 -104.7096 44.5850 44.5945
 ```
 
-* create fds input file using:
+* create an fds input file using:
 
 `dem2fds -overlap -dir terrain\tower tower.in`
 
@@ -220,7 +220,7 @@ LONGLATMINMAX
 `dem2fds -overlap -show -dir terrain\tower tower.in`
 
 where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
-The `-show` option lables the images files and shows a red rectangle for the region to be simulated.
+The `-show` option labels the images files and shows a red rectangle for the region to be simulated.
 
 * create the following image using the commands:
 
