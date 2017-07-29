@@ -204,3 +204,30 @@ smokeview tower.fds
 ```
 
 ![devils tower](https://github.com/gforney/smv/wiki/images/tower1.png)
+
+2. Devils Tower
+
+* dem2fds input file:
+
+```
+GRID
+ 100 100 30
+LONGLATMINMAX
+ -104.7256 -104.7096 44.5850 44.5945```
+
+* create fds input file using:
+
+`dem2fds -overlap -show -dir terrain\tower tower.in`
+
+where terrain\tower is a directory containing elevation data and terrain images for Devils Tower.
+The `-show` option lables the images files and shows a red rectangle for the region to be simulated.
+
+* create following image using the commands:
+
+```
+fds tower.fds
+smokeview tower.fds
+```
+
+![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
+
