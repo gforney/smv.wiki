@@ -215,7 +215,7 @@ GRID
 LONGLATMINMAX
  -104.7256 -104.7096 44.5850 44.5945```
 
-* create fds input file using:
+* create an fds input file using:
 
 `dem2fds -overlap -show -dir terrain\tower tower.in`
 
