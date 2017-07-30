@@ -236,6 +236,8 @@ GRID
 LONGLATMINMAX
  -104.7256 -104.7096 44.5850 44.5945```
 
+![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
+
 * create an fds input file using:
 
 Again, the -show option is used to hilight the region being simulated and identify the files that were downloaded.
@@ -246,7 +248,6 @@ where terrain\tower is a directory containing elevation data and terrain images 
 
 * create the following image using the commands:
 
-![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
 
 ```
 fds tower.fds
