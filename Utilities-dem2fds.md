@@ -234,9 +234,8 @@ of the data files that were downloaded rather than the region being modeled.
 GRID
  100 100 30
 LONGLATMINMAX
- -104.7256 -104.7096 44.5850 44.5945```
-
-![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
+ -104.7256 -104.7096 44.5850 44.5945
+```
 
 * create an fds input file using:
 
@@ -248,15 +247,11 @@ where terrain\tower is a directory containing elevation data and terrain images 
 
 * create the following image using the commands:
 
+![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
 
 ```
 fds tower.fds
 smokeview tower.fds
 ```
-
-
-
-
-test
 
 
