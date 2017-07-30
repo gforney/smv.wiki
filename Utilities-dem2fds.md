@@ -6,7 +6,7 @@ Notes on creating FDS input files from digital elevation map (dem) files
 
 * Download and install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain image files from jpeg 2000 to jpeg format.
 
-* Go to the the USGS National Map website  <https://viewer.nationalmap.gov/basic/> 
+* Go to the USGS National Map website  <https://viewer.nationalmap.gov/basic/> 
 to obtain elevation and terrain image data files.
 These files are used by `dem2fds` to create FDS input files.
 This website has a map of the United States on the right and a set of data
