@@ -1,12 +1,13 @@
-Notes on creating FDS input files from digital elevation map (dem) files
+Notes on creating FDS input files from digital elevation map (dem) files using the utility dem2fds.
+This utility is provided with the most recent version of Smokeview.
 
 ### Preliminaries
 
-* Download and install Smokeview from <https://pages.nist.gov/fds-smv/downloads.html>
+* Download and install Smokeview from <https://pages.nist.gov/fds-smv/downloads.html>.  This download provides the utility `dem2fds` used for creating the FDS input files.
 
 * Download and install Imagemagick from <http://www.imagemagick.org/script/binary-releases.php>.  This program is used to convert terrain image files from jpeg 2000 to jpeg format.
 
-* Go to the USGS National Map website  <https://viewer.nationalmap.gov/basic/> 
+* Go to the USGS National Map website at <https://viewer.nationalmap.gov/basic> 
 to obtain elevation and terrain image data files.
 These files are used by `dem2fds` to create FDS input files.
 This website has a map of the United States on the right and a set of data
