@@ -198,7 +198,8 @@ cases when there is no overlap between two adjacent images.
 
 Data files used for the Devils Tower examples may be
 [downloaded from here.](https://drive.google.com/drive/folders/0B-W-dkXwdHWNSnk0RE9aMDhhekE?usp=sharing)
-These files were generated using the steps outlined previously.
+These files were generated using the steps outlined previously.  The .jp2 files do not need to be downloaded 
+unless you want to experiment converting image files from jpeg 2000 to jpeg format.
 
 1. Devils Tower I
 
