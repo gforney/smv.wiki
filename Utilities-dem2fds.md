@@ -196,6 +196,10 @@ cases when there is no overlap between two adjacent images.
 
 ### Examples
 
+Data files used for the Devils Tower examples may be
+[downloaded from here.](https://drive.google.com/drive/folders/0B-W-dkXwdHWNSnk0RE9aMDhhekE?usp=sharing)
+These files were generated using the steps outlined previously.
+
 1. Devils Tower I
 
 [Devils tower](https://en.wikipedia.org/wiki/Devils_Tower) is located in north eastern Wyoming.  
