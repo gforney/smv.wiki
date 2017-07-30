@@ -164,7 +164,8 @@ latmin, latmax - minimum and maximum latitude
 ### dem2fds Command Line Options
 
 ```
-dem2fds (SMV6.5.3-3-g4322120) Jul  5 2017
+
+dem2fds (SMV6.5.3-57-g038cc8b) Jul 28 2017
 Create an FDS input file using elevation and image
   data obtained from http://viewer.nationalmap.gov 
 
@@ -177,6 +178,11 @@ Usage:
   -help      - display help summary
   -help_all  - display all help info
   -version   - display version information
+  -elevs    - output elevations, do not create an FDS input file
+  -matl matl_id - specify a MATL ID for use with the -geom option 
+  -overlap - assume that there is a 300 pixel overlap between maps.
+  -show     - highlight image and fds scenario boundaries
+  -surf surf_id - specify surf ID for use with OBSTs or geometry 
 ```
 
 * The `-obst` option is used by default.
