@@ -62,11 +62,13 @@ GRID
  longmin longmax latmin latmax
 ```
 
-The parameters `ibar` and `jbar` are the number of longitude and latitude divisions
-and `kbar` is the number of divisions along the z direction.  The parameters
+The integer parameters `ibar`, `jbar` and `kbar` are the values desired 
+for the `IJK` keyword on the `&MESH` line in the FDS input file.   
+Thes parameters are the number of longitude and latitude divisions
+and the number of divisions along the z direction respectively.  The parameters
 `longmin`, `longmax`, `latmin` and `latmax`
 are the minimum and maximum
-longitude and latitude enclosing the region  being modeled.
+longitude and latitude values enclosing the region  being modeled.
 
 Two other methods for specifying a terrain region are to use the
 `LONGLATCENTER` or `LONGLATORIG` keywords as in
@@ -88,7 +90,7 @@ GRID
 ```
 
 where `dx` and `dy` are the scenario width and length in meters
-( `ibar`, `jbar` and `ibar` are defined as before),
+( `ibar`, `jbar` and `kbar` are defined as before),
 `longcen` and `latcen` are the longitude and
 latitude at the scenario center,
 `i.e.` at position (`dx/2`, `dy/2`)
@@ -96,10 +98,10 @@ and `longorig` and `latorig` are the longitude and
 latitude at the scenario origin,
 `i.e.` at position (`0.0, 0.0`).
 
-* Finally to create an FDS input file, run the command:
+* Finally, create an FDS input file, by running the command:
 
 ```
- dem2fds -d elevation_directory casename.in
+ dem2fds -dir elevation_directory casename.in
 ```
 where `elevation_directory` is the path of the directory containing the
 elevation and image files downloaded previously and
