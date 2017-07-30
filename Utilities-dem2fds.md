@@ -62,13 +62,13 @@ GRID
  longmin longmax latmin latmax
 ```
 
-The integer parameters `ibar`, `jbar` and `kbar` are the values desired 
-for the `IJK` keyword on the `&MESH` line in the FDS input file.   
-Thes parameters are the number of longitude and latitude divisions
-and the number of divisions along the z direction respectively.  The parameters
+The integer parameters `ibar`, `jbar` and `kbar` are used 
+to define the `IJK` keyword of the FDS input file's `&MESH` namelist.   
+In dem2fds, these parameters correspond to the number of longitude and latitude divisions
+and the number of divisions along the z direction respectively.  The decimal parameters
 `longmin`, `longmax`, `latmin` and `latmax`
 are the minimum and maximum
-longitude and latitude values enclosing the region  being modeled.
+longitude and latitude values enclosing the region being modeled.
 
 Two other methods for specifying a terrain region are to use the
 `LONGLATCENTER` or `LONGLATORIG` keywords as in
