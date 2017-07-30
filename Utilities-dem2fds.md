@@ -49,7 +49,7 @@ On Linux or a Mac, run the `jp2conv.sh` command.
 These commands are installed with the latest version of Smokeview.
 
 Put the downloaded elevation and terrain files in a directory.  This directory may then be referenced by
-dem2fds when creating a FDS input file.
+dem2fds using the -dir command line keyword when creating a FDS input file.
 
 ### Creating an FDS input file from dem data
 
