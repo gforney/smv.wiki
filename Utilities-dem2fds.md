@@ -1,4 +1,4 @@
-Notes on creating FDS input files from digital elevation map (dem) files (preliminary)
+Notes on creating FDS input files from digital elevation map (dem) files
 
 ### Preliminaries
 
