@@ -247,11 +247,11 @@ where terrain\tower is a directory containing elevation data and terrain images 
 
 * create the following image using the commands:
 
-![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
-
 ```
 fds tower.fds
 smokeview tower.fds
 ```
+
+![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
 
 
