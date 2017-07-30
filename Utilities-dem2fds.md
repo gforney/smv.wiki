@@ -237,8 +237,9 @@ smokeview tower.fds
 2. Devils Tower II
 
 This example is similar to the first.  It uses the -show command line option of dem2fds 
-to label the terrain image files and to show a red rectangle for the region being simulated.
-This is useful for ensuring that the correct elevation and image files have been downloaded.
+to add file names to the terrain images and to show a red rectangle for the region being simulated.
+This is useful for ensuring that the correct elevation and image files are being used and if not which 
+ones should be downloaded.
 
 * dem2fds input file:
 
