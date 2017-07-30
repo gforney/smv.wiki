@@ -1,5 +1,4 @@
 Notes on creating FDS input files from digital elevation map (dem) files using the utility dem2fds.
-This utility is provided with the most recent version of Smokeview.
 
 ### Preliminaries
 
