@@ -196,8 +196,9 @@ cases when there is no overlap between two adjacent images.
 
 1. Devils Tower
 
-[Devils tower](https://en.wikipedia.org/wiki/Devils_Tower) is located in north eastern Wyoming.  It was chosen as a
-test case for dem2fds because it is easy to verify that the geometry and the image is consistent
+[Devils tower](https://en.wikipedia.org/wiki/Devils_Tower) is located in north eastern Wyoming.  
+This region was chosen as a
+test case because it is easy to verify (or not) that the geometry and the overlayed image is consistent
 at the tower location.
 
 * dem2fds input file:
