@@ -11,8 +11,7 @@ to obtain elevation and terrain image data files.
 These files are used by dem2fds to create FDS input files.
 This website has a map of the United States on the right and a set of data
 download options is on the left. Zoom in on the region
-of interest then download elevation ( _Elevation Products (3DEP)_ )  
-and terrain image ( _Imagery - 1 meter (NAIP)_ ) files using the steps described below.
+of interest then download elevation ( _Elevation Products (3DEP)_ ) and terrain image ( _Imagery - 1 meter (NAIP)_ ) files using the steps described below.
 
 ![USGS dem webpage](https://github.com/gforney/smv/wiki/images/usgs_dem_webpage.png)
 
