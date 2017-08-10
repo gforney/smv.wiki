@@ -1,4 +1,6 @@
 Notes on creating FDS input files from digital elevation map (dem) files using the utility dem2fds.
+dem2fds is a utility installed along with FDS and Smokeview that may be used to convert elevation and image
+data obtained from the USGS website <https://viewer.nationalmap.gov/basic>  into FDS input files.
 
 ### Preliminaries
 
