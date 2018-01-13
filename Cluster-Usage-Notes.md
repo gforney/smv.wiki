@@ -1,4 +1,4 @@
-##Becoming root
+## Becoming root
 
 * To become root, type:
 ```
