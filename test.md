@@ -36,7 +36,7 @@ to
  jdoe:x:12345:18660:John Doe (NIST):/home/jdoe:/bin/bash
 ```
 
-See /etc/passwd for other examples.  Then type ''passsync'' to update your changes.
+See /etc/passwd for other examples.  Then type `passsync` to update your changes.
 
 Add a samba account
 
