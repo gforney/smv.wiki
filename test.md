@@ -40,7 +40,9 @@ See /etc/passwd for other examples.  Then type `passsync` to update your changes
 
 Add a samba account
 
+```
  smbpasswd -a user
+```
 
 ## Removing a user account
 
@@ -48,10 +50,14 @@ Edit the /etc/passwd file to remove the user's password entry
 
 Update the passwd file by typing:
 
+```
  pwconv
  passsync
+```
 
 Remove the user's files with:
 
+```
  cd /home
  rm -r user_name
+```
