@@ -11,7 +11,9 @@ Note the "-" in "su -" is important. It causes root's startup files to be invoke
 
 If user has an account on the old cluster then use the uid defined in /etc/passwd.BAK on leo.cfr.nist.gov
 
+```
  useradd -u uid user
+```
 
 On burn use
 
