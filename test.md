@@ -7,7 +7,7 @@
 * Then type the password.
 Note the "-" in "su -" is important. It causes root's startup files to be invoked (i.e., just typing su will not work).
 
-##Adding a user account
+## Adding a user account
 
 If user has an account on the old cluster then use the uid defined in /etc/passwd.BAK on leo.cfr.nist.gov
 
@@ -38,7 +38,7 @@ Add a samba account
 
  smbpasswd -a user
 
-##Removing a user account
+## Removing a user account
 
 Edit the /etc/passwd file to remove the user's password entry 
 
