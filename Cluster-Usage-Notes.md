@@ -4,6 +4,7 @@
 
 ```
  su -
+```
 
 then type the password.
 Note the "-" in "su -" is important. It causes root's startup files to be invoked (i.e., just typing su will not work).
