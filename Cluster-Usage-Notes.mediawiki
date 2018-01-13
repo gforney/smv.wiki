@@ -13,7 +13,6 @@ On burn use
 
  useradd -d /home4/user -u uid user
 
-
 Set password and synchronize
 
  passwd user
@@ -62,20 +61,23 @@ cd into the directory .ssh and type
 
 If a node becomes unresponsive (say blaze001) type the following command as root
 
-rpower blaze001 cycle
+placeholder for power reset command 
 
 ==Rebooting the cluster==
 
 * login to the blaze console as root
+placeholder for instructions to reboot cluster
 
 ==Powering down the cluster==
 
 * login to the blaze console as root
+placeholder for instructions to power down cluster
 
 ==Powering up the cluster (reverse of power down instructions)==
 
-* Turn on (four) main circuit boxes for blaze (2 on left) and burn (2 on right). But wait to turn on blaze, burn, and firestore.
+* Turn on (four) main circuit boxes for blaze (2 on left) and burn (2 on right). 
 * Wait few minutes - this gives the network switches time to "boot up" . 
+placeholder for power up instructions
 
 ==Setting clocks to the correct time==
 
@@ -132,11 +134,6 @@ Note: only batch is available now.
 * batch3 - blaze072->blaze107 - nodes in 3rd blaze cabinet
 * batch4 - blaze108->blaze119 - leftover nodes
 
-* batch23 - nodes blaze036->blaze107 - note these queue would be used to run lots of single mesh cases or a case using the gigabit switch 
-* batch123 - nodes blaze001->blaze107 - ditto
-
-
-
 ===burn===
 
 * batch - burn001->burn036
@@ -148,8 +145,6 @@ A file named /etc/sysconfig/pbs_mom containing
  ulimit -s unlimited
 
 was added to each compute node on the burn and blaze cluster.  This was to ensure that unlimited stack was available to each node of an openmpi job.
-
-
 
 == Restarting ganglia ==
 
