@@ -26,11 +26,15 @@ Set password and synchronize
 
 Add information to /etc/passwd about the user you just added.  For example, change
 
+```
  jdoe:x:12345:18660::/home/jdoe:/bin/bash
+```
 
 to
 
+```
  jdoe:x:12345:18660:John Doe (NIST):/home/jdoe:/bin/bash
+```
 
 See /etc/passwd for other examples.  Then type ''passsync'' to update your changes.
 
