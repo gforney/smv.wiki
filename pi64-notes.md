@@ -8,3 +8,4 @@
 8. add this ssh key to github
 9. sudo apt-get install build-essential (this installs make and the gnu compilers)
 10. sudo apt-get install openmpi-bin libopenmpi-dev
+11. sudo apt-get install gfortran
