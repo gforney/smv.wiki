@@ -7,3 +7,4 @@
 7. generate ssh key on pi64 using ssh-keygen -t rsa
 8. add this ssh key to github
 9. sudo apt-get install build-essential (this installs make and the gnu compilers)
+10. sudo apt-get install openmpi-bin libopenmpi-dev
