@@ -1,6 +1,7 @@
 1. sudo apt-get update
 2. sudo apt-get install vim
 3. sudo apt-get install git
+(clone fds/smokeview repos in the usual way)
 4. sudo adduser gforney sudo (this allows gforney to use the sudo command )
 5. apt-get install openssh-client (may already be installed)
 6. apt-get install openssh-server
