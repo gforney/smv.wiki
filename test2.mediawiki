@@ -1,6 +1,6 @@
 <table cellspacing=5>
 <tr><td><h3>Color name</h3></td><td><h3>Color sample</h3></td><td align="center"><h3>R</h3></td><td align="center"><h3>G</h3></td><td align="center"><h3>B</h3></td></tr>
-<tr><td>ALICE BLUE</td><td><font color="#f0f8ff"><b>ALICE BLUE</b></font></td><td>240</td><td>248</td><td>255</td></tr>
+<tr><td>ALICE BLUE</td><td><font color="#f0f8ff">ALICE BLUExx</font></td><td>240</td><td>248</td><td>255</td></tr>
 <tr><td>ANTIQUE WHITE</td><td><font color="#faebd7"><b>ANTIQUE WHITE</b></font></td><td>250</td><td>235</td><td>215</td></tr>
 </table>
 ==Becoming root==
