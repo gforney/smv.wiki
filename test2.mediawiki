@@ -1,6 +1,6 @@
 ==Becoming root==
 
-<span style="color:#FF0000"> This text will be red </span>
+<img src=https://singlecolorimage.com/get/33fd8f/60x60>
 
 * To become root, type:
  su -
