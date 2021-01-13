@@ -1,6 +1,6 @@
 ==Becoming root==
 
-<img src="https://singlecolorimage.com/get/33fd8f/60x60">
+<img src="https://singlecolorimage.com/get/33fd8f/30x30">
 
 * To become root, type:
  su -
