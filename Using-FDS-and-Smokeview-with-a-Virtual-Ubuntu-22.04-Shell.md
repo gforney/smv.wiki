@@ -8,6 +8,11 @@ sudo apt install gcc g++ gfortran make
 
 sudo apt-get install freeglut3-dev
 
+sudo apt install libx11-dev
+sudo apt-get install xorg
+sudo apt-get install libxmu-dev
+sudo apt-get install libxi-dev
+
 ssh-keygen -t rsa
 
 sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev 
