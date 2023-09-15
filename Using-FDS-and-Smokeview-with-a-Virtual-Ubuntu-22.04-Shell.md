@@ -13,6 +13,7 @@ sudo apt install libx11-dev
 sudo apt-get install xorg
 sudo apt-get install libxmu-dev
 sudo apt-get install libxi-dev
+sudo apt install xvfb
 
 ssh-keygen -t rsa
 
