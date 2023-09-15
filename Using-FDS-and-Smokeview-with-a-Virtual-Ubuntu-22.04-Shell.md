@@ -7,6 +7,7 @@ sudo apt-get update
 sudo apt install gcc g++ gfortran make
 
 sudo apt-get install freeglut3-dev
+sudo apt-get install mesa-utils
 
 sudo apt install libx11-dev
 sudo apt-get install xorg
