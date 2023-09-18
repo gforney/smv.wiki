@@ -50,5 +50,7 @@
 
 * sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev 
 
+* sudo apt install texlive texlive-extras texlive-science
+
 
 
