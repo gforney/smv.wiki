@@ -28,28 +28,26 @@
 
 # oracle virtualbox
 
-* set sudo privilidges 
+* set sudo privileges 
 1. su -
 1. usermod -aG sudo username
+
+* define ssh key for access to github
 1. ssh-keygen -t rsa
 
+* update ubuntu repos
+1. sudo apt-get update
 
+* install packages for FDS build 
+1. sudo apt install gfortran openmpi-bin openmpi-doc libopenmpi-dev 
 
+* install packages for smokeview build
+1. sudo apt-get install freeglut3-dev mesa-utils libx11-dev libxmu-dev libxi-dev
 
+* install packages for building manuals
+1. sudo apt install texlive texlive-extras texlive-science
 
-* sudo apt-get update
-
-* sudo apt install gfortran
-
-* sudo apt-get install freeglut3-dev mesa-utils
-
-* sudo apt install libx11-dev libxmu-dev libxi-dev
-
-
-* sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev 
-
-* sudo apt install texlive texlive-extras texlive-science
-
-* see https://github.com/cli/cli/blob/trunk/docs/install_linux.md for installing gh
+* install latest gh (command line version of git)
+1. see https://github.com/cli/cli/blob/trunk/docs/install_linux.md for installing gh
 
 
