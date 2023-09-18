@@ -29,8 +29,8 @@
 # oracle virtualbox
 
 * set sudo privileges 
-1. su -
-1. usermod -aG sudo username
+** su -
+** usermod -aG sudo username
 
 * define ssh key for access to github
 1. ssh-keygen -t rsa
