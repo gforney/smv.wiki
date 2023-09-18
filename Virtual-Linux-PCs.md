@@ -27,6 +27,10 @@ sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev
 
 oracle virtualbox
 
+su -
+
+usermod -aG sudo username
+
 
 
 
