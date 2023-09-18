@@ -45,7 +45,7 @@
 1. sudo apt-get install freeglut3-dev mesa-utils libx11-dev libxmu-dev libxi-dev
 
 * install packages for building manuals
-1. sudo apt install texlive texlive-extras texlive-science
+1. sudo apt install texlive texlive-latex-extra texlive-science
 
 * install imagemagick for image comparison
 1. sudo apt install imagemagick-6.q16
