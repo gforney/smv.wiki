@@ -17,7 +17,6 @@
 * sudo apt-get install xorg
 * sudo apt-get install libxmu-dev
 
-* see https://github.com/cli/cli/blob/trunk/docs/install_linux.md for installing gh
 * sudo apt-get install libxi-dev
 * sudo apt install xvfb
 
@@ -29,11 +28,10 @@
 
 # oracle virtualbox
 
-* su -
-
-* usermod -aG sudo username
-
-* ssh-keygen -t rsa
+* set sudo privilidges 
+1. su -
+1. usermod -aG sudo username
+1. ssh-keygen -t rsa
 
 
 
@@ -52,5 +50,6 @@
 
 * sudo apt install texlive texlive-extras texlive-science
 
+* see https://github.com/cli/cli/blob/trunk/docs/install_linux.md for installing gh
 
 
