@@ -47,6 +47,9 @@
 * install packages for building manuals
 1. sudo apt install texlive texlive-extras texlive-science
 
+* install imagemagick for image comparison
+1. sudo apt install imagemagick-6.q16
+
 * install latest gh (command line version of git)
 1. see https://github.com/cli/cli/blob/trunk/docs/install_linux.md for installing gh
 
