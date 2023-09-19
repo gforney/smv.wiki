@@ -1,5 +1,3 @@
-# oracle virtualbox
-
 * set sudo privileges 
 1. su -
 1. usermod -aG sudo username
