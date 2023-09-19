@@ -43,6 +43,8 @@
 
 * install packages for smokeview build
 1. sudo apt-get install freeglut3-dev mesa-utils libx11-dev libxmu-dev libxi-dev
+1. sudo apt install clang-format
+1. sudo apt install clang-tidy
 
 * install packages for building manuals
 1. sudo apt install texlive texlive-latex-extra texlive-science
