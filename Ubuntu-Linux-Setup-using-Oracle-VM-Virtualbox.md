@@ -16,6 +16,9 @@
 1. sudo apt install clang-format
 1. sudo apt install clang-tidy
 
+* install slurm
+1. sudo apt install slurm-wlm slurm-client munge
+
 * install packages for building manuals
 1. sudo apt install texlive texlive-latex-extra texlive-science
 
